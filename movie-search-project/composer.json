@@ -1,0 +1,92 @@
+{
+  "name": "moviesearch/movie-search-pro-ultimate",
+  "description": "Movie Search Pro Ultimate - универсальная система поиска фильмов из всех источников с поддержкой многопоточности",
+  "type": "project",
+  "keywords": [
+    "movie",
+    "search",
+    "parser",
+    "api",
+    "tmdb",
+    "imdb",
+    "kinopoisk",
+    "rotten-tomatoes",
+    "metacritic"
+  ],
+  "homepage": "https://github.com/moviesearch/pro-ultimate",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Movie Search Team",
+      "email": "support@moviesearch.pro",
+      "homepage": "https://moviesearch.pro"
+    }
+  ],
+  "require": {
+    "php": ">=7.4.0",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "ext-simplexml": "*",
+    "ext-dom": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.0",
+    "monolog/monolog": "^2.0",
+    "guzzlehttp/guzzle": "^7.0",
+    "vlucas/phpdotenv": "^5.0",
+    "symfony/var-dumper": "^5.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "MovieSearch\\": "src/"
+    },
+    "files": [
+      "config/constants.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "MovieSearch\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit tests/",
+    "check": [
+      "@phpcs",
+      "@test"
+    ],
+    "phpcs": "phpcs --standard=PSR12 src/",
+    "start": "php -S localhost:8000",
+    "deploy": "rsync -avz --exclude='node_modules' --exclude='.git' ./ user@server:/var/www/movie-search/",
+    "setup": [
+      "mkdir -p search_results parsed_results logs cache",
+      "chmod 777 search_results parsed_results logs cache",
+      "cp .env.example .env"
+    ]
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true,
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "support": {
+    "email": "support@moviesearch.pro",
+    "issues": "https://github.com/moviesearch/pro-ultimate/issues",
+    "docs": "https://docs.moviesearch.pro"
+  },
+  "funding": [
+    {
+      "type": "patreon",
+      "url": "https://patreon.com/moviesearch"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/moviesearch"
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+    "title": "Интерстеллар",
+    "title_ru": "Интерстеллар",
+    "original_title": "Interstellar",
+    "year": "5 Н",
+    "overview": "Когда засуха, пыльные бури и вымирание растений приводят человечество к продовольственному кризису, коллектив исследователей и учёных отправляется сквозь червоточину (которая предположительно соединяет области пространства-времени через большое расстояние) в путешествие, чтобы превзойти прежние ограничения для космических путешествий человека и найти планету с подходящими для человечества условиями.",
+    "release_date": "5 Ноябрь 2014",
+    "runtime": 169,
+    "genres": [
+        "приключения",
+        "драма",
+        "фантастика"
+    ],
+    "country": "Великобритания, США",
+    "language": "Английский",
+    "director": "Кристофер Нолан",
+    "writer": "",
+    "cast": [
+        "Мэттью Макконахи",
+        "Энн Хэтэуэй",
+        "Майкл Кейн",
+        "Джессика Честейн",
+        "Кейси Аффлек"
+    ],
+    "poster": "https:\/\/image.tmdb.org\/t\/p\/w500\/vReLRjDV9XPhiOSEW7QWow4DXwf.jpg",
+    "budget": "165,000,000 $",
+    "revenue": "746,606,706 $",
+    "tagline": "«Следующий шаг человечества станет величайшим»",
+    "rated": "",
+    "awards": "",
+    "age_rating": "",
+    "ratings": {
+        "tmdb": 8.463,
+        "imdb": 8.7,
+        "kinopoisk": 8.7,
+        "rotten_tomatoes": null,
+        "metacritic": null
+    },
+    "ids": {
+        "tmdb": 157336,
+        "imdb": "tt0816692",
+        "wikidata": "Q13417189",
+        "kinopoisk": 258687,
+        "rotten_tomatoes": "m\/interstellar_2014",
+        "metacritic": "movie\/interstellar"
+    },
+    "sources": {
+        "tmdb": {
+            "id": 157336,
+            "title": "Интерстеллар",
+            "original_title": "Interstellar",
+            "overview": "Когда засуха, пыльные бури и вымирание растений приводят человечество к продовольственному кризису, коллектив исследователей и учёных отправляется сквозь червоточину (которая предположительно соединяет области пространства-времени через большое расстояние) в путешествие, чтобы превзойти прежние ограничения для космических путешествий человека и найти планету с подходящими для человечества условиями.",
+            "release_date": "5 Ноябрь 2014",
+            "runtime": 169,
+            "poster_url": "https:\/\/image.tmdb.org\/t\/p\/w500\/vReLRjDV9XPhiOSEW7QWow4DXwf.jpg",
+            "backdrop_url": "https:\/\/image.tmdb.org\/t\/p\/w1280\/5XNQBqnBwPA9yT0jZ0p3s8bbLh0.jpg",
+            "vote_average": 8.463,
+            "vote_count": 38320,
+            "popularity": 39.9652,
+            "imdb_id": "tt0816692",
+            "wikidata_id": "Q13417189",
+            "facebook_id": "Interstellarmovie",
+            "instagram_id": "interstellarmovie",
+            "twitter_id": "Interstellar",
+            "genres": [
+                "приключения",
+                "драма",
+                "фантастика"
+            ],
+            "production_countries": [
+                "Великобритания",
+                "США"
+            ],
+            "spoken_languages": [
+                "Английский"
+            ],
+            "director": "Кристофер Нолан",
+            "writer": "Джонатан Нолан",
+            "cast": [
+                "Мэттью Макконахи",
+                "Энн Хэтэуэй",
+                "Майкл Кейн",
+                "Джессика Честейн",
+                "Кейси Аффлек"
+            ],
+            "budget": "165,000,000 $",
+            "revenue": "746,606,706 $",
+            "status": "Released",
+            "tagline": "«Следующий шаг человечества станет величайшим»",
+            "age_rating": "PG-13",
+            "homepage": "",
+            "original_language": "Английский"
+        },
+        "omdb": [],
+        "wikidata": {
+            "id": "Q13417189",
+            "labels": {
+                "en": "Interstellar",
+                "ru": "Интерстеллар"
+            },
+            "descriptions": {
+                "en": "2014 film by Christopher Nolan",
+                "ru": "фильм Кристофера Нолана 2014 года"
+            },
+            "imdb_id": "tt0816692",
+            "kinopoisk_id": null,
+            "rotten_tomatoes_id": "m\/interstellar_2014",
+            "tmdb_id": "157336",
+            "metacritic_id": "movie\/interstellar",
+            "film_affinity_id": null,
+            "all_ids": {
+                "imdb": "tt0816692",
+                "rotten_tomatoes": "m\/interstellar_2014",
+                "tmdb": "157336",
+                "metacritic": "movie\/interstellar"
+            }
+        },
+        "kinopoisk": {
+            "kinopoisk_id": 258687,
+            "imdb_id": "tt0816692",
+            "tmdb_id": null,
+            "title_ru": "Интерстеллар",
+            "title_en": "",
+            "title_original": "Interstellar",
+            "year": 2014,
+            "description": "Когда засуха, пыльные бури и вымирание растений приводят человечество к продовольственному кризису, коллектив исследователей и учёных отправляется сквозь червоточину (которая предположительно соединяет области пространства-времени через большое расстояние) в путешествие, чтобы превзойти прежние ограничения для космических путешествий человека и найти планету с подходящими для человечества условиями.",
+            "slogan": "Следующий шаг человечества станет величайшим",
+            "rating_kp": 8.7,
+            "rating_imdb": 8.7,
+            "rating_film_critics": 7.1,
+            "rating_rf_critics": 81,
+            "rating_await": null,
+            "film_length": 169,
+            "countries": [
+                "США",
+                "Великобритания",
+                "Канада"
+            ],
+            "genres": [
+                "драма",
+                "фантастика",
+                "приключения"
+            ],
+            "poster_url": "https:\/\/kinopoiskapiunofficial.tech\/images\/posters\/kp\/258687.jpg",
+            "poster_url_preview": "https:\/\/kinopoiskapiunofficial.tech\/images\/posters\/kp_small\/258687.jpg",
+            "cover_url": "https:\/\/avatars.mds.yandex.net\/get-ott\/212840\/2a0000017c2839ec77fcdddef3d2ea36a2dc\/orig",
+            "logo_url": "https:\/\/avatars.mds.yandex.net\/get-ott\/2439731\/2a0000016fae962c6bf6cc87fd2098ed9035\/orig",
+            "web_url": "https:\/\/www.kinopoisk.ru\/film\/258687\/",
+            "premiere_ru": "",
+            "premiere_world": "",
+            "serial": false,
+            "short_film": false
+        },
+        "rotten_tomatoes": {
+            "title": "\n     Interstellar  \n  ",
+            "rating": null,
+            "audience_score": null,
+            "critics_consensus": null,
+            "reviews_count": 0,
+            "fresh": null,
+            "rotten": null,
+            "id": "interstellar_2014",
+            "url": "https:\/\/www.rottentomatoes.com\/m\/interstellar_2014"
+        },
+        "metacritic": []
+    },
+    "search_log": [
+        {
+            "time": "01:58:29",
+            "message": "🚀 Запускаем поиск: Интерстеллар",
+            "type": "info"
+        },
+        {
+            "time": "01:58:29",
+            "message": "🌍 Язык поиска: ru",
+            "type": "info"
+        },
+        {
+            "time": "01:58:29",
+            "message": "🔍 Определено название фильма",
+            "type": "info"
+        },
+        {
+            "time": "01:58:29",
+            "message": "🔍 Шаг 1: Поиск в TMDB",
+            "type": "info"
+        },
+        {
+            "time": "01:58:30",
+            "message": "✅ Найден в TMDB: Интерстеллар",
+            "type": "info"
+        },
+        {
+            "time": "01:58:30",
+            "message": "🔍 Шаг 2: IMDb ID найден: tt0816692",
+            "type": "info"
+        },
+        {
+            "time": "01:58:30",
+            "message": "🔍 Шаг 3: Поиск в OMDb",
+            "type": "info"
+        },
+        {
+            "time": "01:58:32",
+            "message": "🔍 Шаг 4: Wikidata ID найден: Q13417189",
+            "type": "info"
+        },
+        {
+            "time": "01:58:32",
+            "message": "🔍 Поиск в Wikidata",
+            "type": "info"
+        },
+        {
+            "time": "01:58:33",
+            "message": "✅ Данные Wikidata получены",
+            "type": "info"
+        },
+        {
+            "time": "01:58:33",
+            "message": "🔗 Найден IMDb ID в Wikidata: tt0816692",
+            "type": "info"
+        },
+        {
+            "time": "01:58:33",
+            "message": "🔗 Найден Rotten Tomatoes ID в Wikidata: m\/interstellar_2014",
+            "type": "info"
+        },
+        {
+            "time": "01:58:33",
+            "message": "🔗 Найден Metacritic ID в Wikidata: movie\/interstellar",
+            "type": "info"
+        },
+        {
+            "time": "01:58:33",
+            "message": "🔍 Поиск в TMDB по IMDb ID",
+            "type": "info"
+        },
+        {
+            "time": "01:58:33",
+            "message": "✅ Найден в TMDB через IMDb ID",
+            "type": "info"
+        },
+        {
+            "time": "01:58:33",
+            "message": "🔍 Шаг 2: IMDb ID найден: tt0816692",
+            "type": "info"
+        },
+        {
+            "time": "01:58:33",
+            "message": "🔍 Шаг 3: Поиск в OMDb",
+            "type": "info"
+        },
+        {
+            "time": "01:58:34",
+            "message": "🔍 Шаг 4: Wikidata ID найден: Q13417189",
+            "type": "info"
+        },
+        {
+            "time": "01:58:34",
+            "message": "⚠️ Wikidata ID уже обработан",
+            "type": "warning"
+        },
+        {
+            "time": "01:58:34",
+            "message": "🔍 Поиск Kinopoisk по названию: Интерстеллар",
+            "type": "info"
+        },
+        {
+            "time": "01:58:34",
+            "message": "✅ Kinopoisk найден по названию: ID 258687",
+            "type": "info"
+        },
+        {
+            "time": "01:58:34",
+            "message": "🔍 Получение данных Kinopoisk по ID",
+            "type": "info"
+        },
+        {
+            "time": "01:58:34",
+            "message": "✅ Данные Kinopoisk получены",
+            "type": "info"
+        },
+        {
+            "time": "01:58:34",
+            "message": "🔗 IMDb ID найден в Kinopoisk: tt0816692",
+            "type": "info"
+        },
+        {
+            "time": "01:58:34",
+            "message": "⚠️ IMDb ID уже обработан",
+            "type": "warning"
+        },
+        {
+            "time": "01:58:34",
+            "message": "🔍 Поиск Metacritic по названию: Интерстеллар",
+            "type": "info"
+        },
+        {
+            "time": "01:58:39",
+            "message": "⚠️ Metacritic не найден по названию",
+            "type": "warning"
+        },
+        {
+            "time": "01:58:39",
+            "message": "🔍 Поиск в Rotten Tomatoes",
+            "type": "info"
+        },
+        {
+            "time": "01:58:40",
+            "message": "✅ Данные Rotten Tomatoes получены",
+            "type": "info"
+        },
+        {
+            "time": "01:58:40",
+            "message": "🔍 Получение данных Metacritic",
+            "type": "info"
+        },
+        {
+            "time": "01:58:44",
+            "message": "🎉 Поиск успешно завершен!",
+            "type": "info"
+        }
+    ]
+}
